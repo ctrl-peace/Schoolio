@@ -4,6 +4,11 @@ An AI-powered syllabus-to-calendar assistant originally built at HopHacks 2025 a
 
 Schoolio takes the stress out of keeping up with deadlines by automatically extracting assignments, exams, due dates, and priorities from course syllabi. No more manually typing due dates at 1am. No more missing assignments because the syllabus was written like a secret code.
 
+<img width="1880" height="1357" alt="image" src="https://github.com/user-attachments/assets/ae811464-c6dd-4336-a304-dd85448385d0" />
+
+<img width="1872" height="657" alt="image" src="https://github.com/user-attachments/assets/d568cac9-efdf-4613-9f84-28bfa58a7402" />
+
+
 ## 🚀 Features
 
 - **AI-Powered Syllabus Parsing:** Upload a PDF syllabus and automatically extract assignments, exams, quizzes, and other actionable academic tasks.
