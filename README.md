@@ -16,6 +16,12 @@ Schoolio takes the stress out of keeping up with deadlines by automatically extr
 - **Task Prioritization:** Assign priority levels to extracted tasks to help students identify what needs attention.
 - **Structured Task Extraction:** Convert syllabus information into structured JSON for further processing and frontend integration.
 
+## 🧪 Testing & Results
+
+- Tested syllabus parsing and assignment extraction using two course syllabi.
+- Initial testing achieved approximately 90%+ accuracy in extracting assignments and due dates.
+- Improved course section identification to help prevent incorrect deadline associations between different sections.
+
 ## 🛠️ Tech Stack
 
 - **Backend:** Java, Spring Boot
